@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple Weather App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="weather-card">
+      <h1 class="title">Weather App</h1>
+      <p class="subtitle">Enter a city name to see today's temperature</p>
+
+      <form id="weatherForm" class="form">
+        <input
+          type="text"
+          id="locationInput"
+          placeholder="e.g. London, Kolkata, New York"
+          autocomplete="off"
+          required
+        />
+        <button type="submit" id="searchBtn">Get Weather</button>
+      </form>
+
+      <!-- Unit toggle -->
+      <div class="units-toggle">
+        <button type="button" id="celsiusBtn" class="unit-btn active">°C</button>
+        <button type="button" id="fahrenheitBtn" class="unit-btn">°F</button>
+      </div>
+
+      <p id="errorMessage" class="error-message"></p>
+
+      <div id="weatherResult" class="result hidden">
+        <div class="location-row">
+          <h2 id="cityName"></h2>
+          <span id="localTime" class="time"></span>
+        </div>
+
+        <div class="temp-row">
+          <div class="temp-main">
+            <img id="weatherIcon" class="icon" alt="Weather icon" />
+            <span id="temperature" class="temp"></span>
+          </div>
+          <span id="conditionText" class="condition"></span>
+        </div>
+
+        <div class="extra-row">
+          <span id="feelsLike"></span>
+          <span id="humidity"></span>
+        </div>
+
+        <div class="aqi-row">
+          <span id="aqiText"></span>
+        </div>
+      </div>
+
+      <p class="footer">
+        Powered by
+        <a href="https://www.weatherapi.com/" target="_blank">WeatherAPI.com</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
